@@ -1,0 +1,11 @@
+{
+  "appId": "es.familiasegura.app",
+  "appName": "Familia Segura",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
